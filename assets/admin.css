@@ -1,0 +1,13 @@
+.lean-banners-edit .lb-cats { margin: .5em 0 0 1.6em; }
+.lean-banners-edit .lb-catlist { max-height: 16em; overflow: auto; border: 1px solid #c3c4c7; background: #fff; padding: .5em .8em; margin: 0 0 .6em; }
+.lean-banners-edit .lb-catlist ul.children { margin: .3em 0 0 1.4em; }
+.lean-banners-edit .lb-row { display: flex; gap: 14px; align-items: flex-start; background: #fff; border: 1px solid #c3c4c7; padding: 12px; margin-bottom: 10px; }
+.lean-banners-edit .lb-handle { cursor: move; color: #8c8f94; margin-top: 4px; }
+.lean-banners-edit .lb-preview { width: 120px; flex: none; }
+.lean-banners-edit .lb-preview img { display: block; max-width: 120px; height: auto; border: 1px solid #dcdcde; }
+.lean-banners-edit .lb-fields { flex: 1; min-width: 0; }
+.lean-banners-edit .lb-fields p { margin: 0 0 .6em; }
+.lean-banners-edit .lb-inline label { margin-right: 1.2em; white-space: nowrap; }
+.lean-banners-edit .lb-remove { color: #b32d2e; }
+.lean-banners-edit .ui-sortable-placeholder { border: 1px dashed #8c8f94; visibility: visible !important; height: 90px; margin-bottom: 10px; }
+@media (max-width: 782px) { .lean-banners-edit .lb-row { flex-wrap: wrap; } }
